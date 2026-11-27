@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find B2B technology partners and explore leading IT service categories on Distinguished.">
+  <title>Distinguished | Find B2B IT Partners</title>
+  <link rel="stylesheet" href="assets/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/bootstrap.bundle.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark site-container" aria-label="Main navigation">
+      <a class="navbar-brand" href="./"><img src="assets/Logo.svg" alt="Distinguished" width="224" height="38"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="main-nav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item dropdown">
+            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Services &amp; Solutions</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#services" data-query="">All service categories</a></li>
+              <li><a class="dropdown-item" href="#services" data-query="Website Development">Website Development</a></li>
+              <li><a class="dropdown-item" href="#services" data-query="Software Development">Software Development</a></li>
+              <li><a class="dropdown-item" href="#services" data-query="Mobile App Development">Mobile App Development</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#marketplace">Resources</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn sign-in" type="button" data-bs-toggle="modal" data-bs-target="#account" data-account="Sign In">Sign In</button>
+          <button class="btn btn-brand listing" type="button" data-bs-toggle="modal" data-bs-target="#account" data-account="Get Listed">Get Listed</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="site-container">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <h1 id="hero-title">Find Best <span>B2B IT Partners</span><br class="d-none d-xxl-block"> for Your Dream Project</h1>
+            <p class="hero-description">Connect with the leading b2b tech companies and Top IT service providers for your business with data-driven insights</p>
+            <form class="service-search" role="search" aria-label="Search service categories">
+              <img src="assets/Frame.svg" alt="">
+              <label class="visually-hidden" for="search">What service are you looking for?</label>
+              <input id="search" type="search" placeholder="What service are you looking for?">
+              <button class="btn btn-brand" type="submit">Search</button>
+            </form>
+            <p class="popular">Popular Searches: <a href="#services" data-query="Website Development">Website Development</a>, <a href="#services" data-query="App Development">App Development</a></p>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <img class="art-portrait" src="assets/HeroPortrait.png" alt="">
+            <div class="review-card">
+              <img class="review-bubble" src="assets/Union.svg" alt="">
+              <img class="review-stars" src="assets/Rating.svg" alt="">
+              <div class="review-avatar"><img src="assets/HeroReviewAvatar.png" alt=""></div>
+              <span class="review-bars"></span>
+            </div>
+            <div class="chart-card"><img src="assets/IllustrationDetails.svg" alt=""></div>
+            <div class="award-card"><img src="assets/Badge1.svg" alt=""></div>
+            <img class="art-line" src="assets/Vector.svg" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="marketplace" class="site-container marketplace" aria-labelledby="marketplace-title">
+      <div class="stats-panel">
+        <h2 id="marketplace-title">Distinguished is a <strong>B2B Marketplace</strong> for Finding Agencies</h2>
+        <dl class="row row-cols-2 row-cols-lg-4 stats-list">
+          <div class="col stat">
+            <span class="stat-icon"><img src="assets/Group.svg" alt=""></span>
+            <dt>Verified Reviews</dt><dd><span class="visually-hidden">40000+</span><span class="stat-number" aria-hidden="true">40000+</span></dd>
+          </div>
+          <div class="col stat">
+            <span class="stat-icon"><img src="assets/CompaniesSoftware.svg" alt=""></span>
+            <dt>Companies &amp; Software</dt><dd><span class="visually-hidden">110000+</span><span class="stat-number" aria-hidden="true">110000+</span></dd>
+          </div>
+          <div class="col stat">
+            <span class="stat-icon"><img src="assets/ResearchSurveys.svg" alt=""></span>
+            <dt>Research &amp; Surveys</dt><dd><span class="visually-hidden">2000+</span><span class="stat-number" aria-hidden="true">2000+</span></dd>
+          </div>
+          <div class="col stat">
+            <span class="stat-icon"><img src="assets/Group1.svg" alt=""></span>
+            <dt>eBooks &amp; Whitepapers</dt><dd><span class="visually-hidden">1000+</span><span class="stat-number" aria-hidden="true">1000+</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+    <section id="services" class="site-container services" aria-labelledby="services-title">
+      <h2 id="services-title">Service Categories</h2>
+      <p class="services-description">Finding business partners is easy with Distinguished. We have an extensive list of leading service providers just for you.</p>
+      <p id="search-status" class="search-status" role="status" hidden></p>
+      <ul class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 service-grid list-unstyled">
+        <li class="col" data-service="Mobile App Development">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/ServiceIcon.svg" alt=""></span>
+            <span>Mobile App<br>Development</span>
+          </button>
+        </li>
+        <li class="col" data-service="Software Development">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon software-icon"><img src="assets/SoftwareDevelopment.svg" alt=""></span>
+            <span>Software<br>Development</span>
+          </button>
+        </li>
+        <li class="col" data-service="Website Development">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/ServiceIcon2.svg" alt=""></span>
+            <span>Website<br>Development</span>
+          </button>
+        </li>
+        <li class="col" data-service="E-commerce Development">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/ServiceIcon1.svg" alt=""></span>
+            <span>E-commerce<br>Development</span>
+          </button>
+        </li>
+        <li class="col" data-service="E-commerce Development">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/BlockchainTechnology.svg" alt=""></span>
+            <span>E-commerce<br>Development</span>
+          </button>
+        </li>
+        <li class="col" data-service="Digital Creative Designing">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/DigitalMarketing.svg" alt=""></span>
+            <span>Digital Creative<br>Designing</span>
+          </button>
+        </li>
+        <li class="col" data-service="Web Designing (UI/UX)">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/WebDesigningUiUx.svg" alt=""></span>
+            <span>Web Designing<br>(UI/UX)</span>
+          </button>
+        </li>
+        <li class="col" data-service="Big Data &amp; AI">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/BigDataBi.svg" alt=""></span>
+            <span>Big Data<br>&amp; AI</span>
+          </button>
+        </li>
+        <li class="col" data-service="App Designing (UI/UX)">
+          <button class="service-card" type="button" data-bs-toggle="modal" data-bs-target="#category">
+            <span class="service-icon "><img src="assets/ServiceIcon3.svg" alt=""></span>
+            <span>App Designing<br>(UI/UX)</span>
+          </button>
+        </li>
+      </ul>
+      <a href="#services" class="browse-link" data-query="">Browse all Services <span aria-hidden="true" class="browse-arrow"></span></a>
+    </section>
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="site-container">
+        <div class="row align-items-center reviews-layout">
+          <div class="col-lg-6 reviews-visual">
+            <img class="img-fluid reviews-illustration" src="assets/reviews-illustration.jpg" width="900" height="900" loading="lazy" alt="">
+          </div>
+          <div class="col-lg-6 reviews-copy">
+            <h2 id="reviews-title"><span>Distinguished</span> Rating &amp; Reviews you can rely on</h2>
+            <p class="reviews-description">Manually filtered 40000+ unbiased reviews from real customers to help you make quick, smart business decisions.</p>
+            <div class="reviews-agencies">
+              <div class="agency-marks" aria-hidden="true">
+                <span>Openx</span><span>u</span><span>C</span>
+              </div>
+              <p>Join with <strong>4600+ Agencies</strong> and start getting feedbacks right now</p>
+            </div>
+            <div class="reviews-actions">
+              <button class="btn btn-brand listing" type="button" data-bs-toggle="modal" data-bs-target="#account" data-account="Get Listed">Get Listed</button>
+              <a class="btn reviews-learn" href="#marketplace">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <h2 class="visually-hidden" id="testimonials-title">Client Testimonials</h2>
+      <div class="testimonials-layout">
+        <button class="btn testimonial-arrow testimonial-previous" type="button" aria-label="Previous testimonial" aria-controls="testimonial-track">
+          <span aria-hidden="true"></span>
+        </button>
+        <div class="testimonial-window">
+          <ul class="testimonial-track list-unstyled mb-0" id="testimonial-track">
+            <li class="card testimonial-card">
+              <div class="testimonial-company">
+                <span class="testimonial-logo testimonial-redwerk" aria-hidden="true"><span>RED</span>WERK</span>
+                <div>
+                  <h3>Redwerk</h3>
+                  <p class="testimonial-stars mb-0"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">5 out of 5 stars</span></p>
+                </div>
+              </div>
+              <figure class="testimonial-quote mb-0">
+                <blockquote>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper purus, in sed tempor est, turpis posuere ultrices. Cursus eu est sit massa.</p>
+                </blockquote>
+                <figcaption class="testimonial-author">
+                  <span class="testimonial-avatar" aria-hidden="true">CV</span>
+                  <div>
+                    <span class="testimonial-name">Cristofer Vetrovs</span>
+                    <span class="testimonial-role">Marketing, Director</span>
+                  </div>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="card testimonial-card">
+              <div class="testimonial-company">
+                <span class="testimonial-logo testimonial-openxcell" aria-hidden="true">Openxcell</span>
+                <div>
+                  <h3>OpenXcell</h3>
+                  <p class="testimonial-stars mb-0"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">5 out of 5 stars</span></p>
+                </div>
+              </div>
+              <figure class="testimonial-quote mb-0">
+                <blockquote>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper purus, in sed tempor est, turpis posuere ultrices. Cursus eu est sit massa.</p>
+                </blockquote>
+                <figcaption class="testimonial-author">
+                  <span class="testimonial-avatar" aria-hidden="true">BS</span>
+                  <div>
+                    <span class="testimonial-name">Brandon Septimus</span>
+                    <span class="testimonial-role">Marketing, Director</span>
+                  </div>
+                </figcaption>
+              </figure>
+            </li>
+            <li class="card testimonial-card">
+              <div class="testimonial-company">
+                <span class="testimonial-logo testimonial-smartsites" aria-hidden="true"><span class="testimonial-bulb"></span></span>
+                <div>
+                  <h3>Smartsites</h3>
+                  <p class="testimonial-stars mb-0"><span aria-hidden="true">★★★★★</span><span class="visually-hidden">5 out of 5 stars</span></p>
+                </div>
+              </div>
+              <figure class="testimonial-quote mb-0">
+                <blockquote>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper purus, in sed tempor est, turpis posuere ultrices. Cursus eu est sit massa.</p>
+                </blockquote>
+                <figcaption class="testimonial-author">
+                  <span class="testimonial-avatar" aria-hidden="true">CW</span>
+                  <div>
+                    <span class="testimonial-name">Carla Workman</span>
+                    <span class="testimonial-role">Marketing, Director</span>
+                  </div>
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+        <button class="btn testimonial-arrow testimonial-next" type="button" aria-label="Next testimonial" aria-controls="testimonial-track">
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="visually-hidden" id="testimonial-status" role="status"></p>
+    </section>
+    <section class="research" id="research" aria-labelledby="research-title">
+      <div class="site-container">
+        <div class="row align-items-center research-layout">
+          <div class="col-lg-6">
+            <h2 id="research-title"><span>Distinguished</span> Research for Business Decisions</h2>
+            <p class="research-description">Stay up to speed or participate in our in-depth, high-quality research work to amplify your brand’s online visibility.</p>
+            <button class="research-link" type="button" data-bs-toggle="modal" data-bs-target="#write-review">Write a Review <span class="browse-arrow" aria-hidden="true"></span></button>
+          </div>
+          <div class="col-lg-6">
+            <div class="research-visual">
+              <img class="research-photo" src="assets/research/photo.jpg" alt="Two colleagues high-fiving at their desks" loading="lazy">
+              <div class="research-badge">
+                <span class="research-check" aria-hidden="true"><img src="assets/research/check.svg" alt=""></span>
+                <p>Found <strong>10k+</strong><br>Agencies</p>
+                <div class="research-agencies" aria-hidden="true">
+                  <img src="assets/research/agency-1.png" alt="" loading="lazy">
+                  <img src="assets/research/agency-2.png" alt="" loading="lazy">
+                  <img src="assets/research/agency-3.png" alt="" loading="lazy">
+                  <img src="assets/research/agency-4.png" alt="" loading="lazy">
+                  <span>10k+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="blog" id="blog" aria-labelledby="blog-title">
+      <div class="site-container">
+        <h2 class="visually-hidden" id="blog-title">Blog</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 blog-grid">
+          <div class="col">
+            <article class="card blog-card h-100">
+              <div class="blog-image">
+                <img src="assets/blog/metaverse.jpg" alt="Woman looking at a phone beside a laptop" loading="lazy">
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Metaverse</span>
+                  <time datetime="2022-06-26">26 June 2022</time>
+                </div>
+                <h3>10 common UI elements beginner designers don't know the name</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card blog-card h-100">
+              <div class="blog-image">
+                <img src="assets/blog/blockchain-desk.jpg" alt="Desktop monitor displaying “Do what is great”" loading="lazy">
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Blockchain</span>
+                  <time datetime="2022-06-26">26 June 2022</time>
+                </div>
+                <h3>10 common UI elements beginner designers don't know the name</h3>
+              </div>
+            </article>
+          </div>
+          <div class="col">
+            <article class="card blog-card h-100">
+              <div class="blog-image">
+                <img src="assets/blog/blockchain-tablet.jpg" alt="Person in a mustard sweater using a tablet" loading="lazy">
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>Blockchain</span>
+                  <time datetime="2022-06-26">26 June 2022</time>
+                </div>
+                <h3>10 common UI elements beginner designers don't know the name</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="company-cta" aria-labelledby="company-cta-title">
+      <div class="site-container company-cta-layout">
+        <div>
+          <h2 id="company-cta-title">Create a Company Profile</h2>
+          <p>Get your company in front of 150,000+ people<br class="d-none d-lg-block"> in 20 minutes or less.</p>
+        </div>
+        <div class="company-cta-actions">
+          <a class="btn company-cta-learn" href="#marketplace">Learn More</a>
+          <button class="btn company-cta-list" type="button" data-bs-toggle="modal" data-bs-target="#account" data-account="Get Listed">Get Listed</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="site-container">
+      <div class="site-footer-layout">
+        <div class="footer-office">
+          <a class="footer-brand" href="./" aria-label="Distinguished home">
+            <img src="assets/Logo.svg" alt="" width="224" height="38">
+          </a>
+          <h2><img src="assets/footer/pin.svg" alt=""> US Office</h2>
+          <address>560 Village Blvd Suite<br>120 - #3 West Palm Beach,<br>FL 33409</address>
+          <ul class="footer-social list-unstyled mb-0" aria-label="Social platforms">
+            <li><img src="assets/footer/facebook.svg" alt="Facebook"></li>
+            <li><img src="assets/footer/twitter.svg" alt="Twitter"></li>
+            <li><img src="assets/footer/linkedin.svg" alt="LinkedIn"></li>
+          </ul>
+        </div>
+        <nav class="footer-menus" aria-label="Footer navigation">
+          <div>
+            <h2>Service Providers</h2>
+            <ul class="list-unstyled mb-0">
+              <li><a href="#marketplace">Why Choose Us</a></li>
+              <li><button type="button" data-bs-toggle="modal" data-bs-target="#account" data-account="Get Listed">Get Listed</button></li>
+              <li><span>Digital Kit</span></li>
+              <li><span>Sponsorship</span></li>
+            </ul>
+          </div>
+          <div>
+            <h2>About Us</h2>
+            <ul class="list-unstyled mb-0">
+              <li><a href="#services">Top Companies</a></li>
+              <li><a href="#research">Methodology</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><span>Press Releases</span></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Resources</h2>
+            <ul class="list-unstyled mb-0">
+              <li><span>Interviews</span></li>
+              <li><span>Write for Us</span></li>
+              <li><span>Privacy &amp; Policy</span></li>
+              <li><span>FAQs</span></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <p class="footer-legal"><span>© 2022 Distinguished, All Rights Reserved</span> <span class="footer-terms">Terms of service</span></p>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="category" tabindex="-1" aria-labelledby="category-title">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-5" id="category-title">Service category</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body"><p class="mb-0">Agency listings for this category are coming soon.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="account" tabindex="-1" aria-labelledby="account-title">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-5" id="account-title">Account</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body"><p class="mb-0" id="account-description"></p></div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade" id="write-review" tabindex="-1" aria-labelledby="write-review-title">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="write-review-title">Write a Review</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body"><p class="mb-0">Review submissions are coming soon.</p></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
